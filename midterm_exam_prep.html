@@ -1,0 +1,2147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade 5 Midterm Exam Prep - Complete Study Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.95;
+        }
+
+        .nav-tabs {
+            display: flex;
+            background: #f8f9fa;
+            border-bottom: 3px solid #dee2e6;
+            overflow-x: auto;
+        }
+
+        .nav-tab {
+            flex: 1;
+            padding: 20px;
+            text-align: center;
+            cursor: pointer;
+            background: #e9ecef;
+            border: none;
+            font-size: 1.1em;
+            font-weight: 600;
+            color: #495057;
+            transition: all 0.3s ease;
+            min-width: 200px;
+        }
+
+        .nav-tab:hover {
+            background: #dee2e6;
+        }
+
+        .nav-tab.active {
+            background: white;
+            color: #667eea;
+            border-bottom: 3px solid #667eea;
+        }
+
+        .tab-content {
+            display: none;
+            padding: 40px;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .section-title {
+            font-size: 2em;
+            color: #667eea;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #f093fb;
+        }
+
+        .vocab-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .vocab-card {
+            background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+            border-left: 5px solid #667eea;
+            padding: 20px;
+            border-radius: 10px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .vocab-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.2);
+        }
+
+        .vocab-term {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .vocab-definition {
+            color: #495057;
+            font-size: 1.05em;
+        }
+
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            background: white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .comparison-table th {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            text-align: left;
+            font-size: 1.2em;
+        }
+
+        .comparison-table td {
+            padding: 20px;
+            border-bottom: 1px solid #dee2e6;
+        }
+
+        .comparison-table tr:hover {
+            background: #f8f9fa;
+        }
+
+        .advantage {
+            color: #28a745;
+            font-weight: 600;
+        }
+
+        .disadvantage {
+            color: #dc3545;
+            font-weight: 600;
+        }
+
+        .concept-box {
+            background: #f8f9fa;
+            border-left: 5px solid #f5576c;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+
+        .concept-box h3 {
+            color: #f5576c;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+
+        .concept-box ul {
+            margin-left: 25px;
+        }
+
+        .concept-box li {
+            margin: 10px 0;
+            color: #495057;
+        }
+
+        .quiz-container {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 15px;
+            margin: 20px 0;
+        }
+
+        .question {
+            background: white;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 10px;
+            border-left: 5px solid #667eea;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        .question-text {
+            font-size: 1.2em;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        .option {
+            background: #f8f9fa;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .option:hover {
+            background: #e9ecef;
+            border-color: #667eea;
+        }
+
+        .option.selected {
+            background: #667eea;
+            color: white;
+            border-color: #667eea;
+        }
+
+        .option.correct {
+            background: #28a745;
+            color: white;
+            border-color: #28a745;
+        }
+
+        .option.incorrect {
+            background: #dc3545;
+            color: white;
+            border-color: #dc3545;
+        }
+
+        .submit-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 25px;
+            font-size: 1.2em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+            margin: 20px 0;
+        }
+
+        .submit-btn:hover {
+            transform: scale(1.05);
+        }
+
+        .score-display {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            font-size: 1.5em;
+            margin: 20px 0;
+            display: none;
+        }
+
+        .score-display.show {
+            display: block;
+            animation: bounceIn 0.6s ease;
+        }
+
+        @keyframes bounceIn {
+            0% { transform: scale(0.8); opacity: 0; }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        .print-btn {
+            background: #28a745;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 20px;
+            font-size: 1.1em;
+            cursor: pointer;
+            margin: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        .print-btn:hover {
+            transform: scale(1.05);
+        }
+
+        .flashcard-mode {
+            perspective: 1000px;
+        }
+
+        .flashcard {
+            width: 100%;
+            height: 250px;
+            position: relative;
+            transform-style: preserve-3d;
+            transition: transform 0.6s;
+            cursor: pointer;
+        }
+
+        .flashcard.flipped {
+            transform: rotateY(180deg);
+        }
+
+        .flashcard-front, .flashcard-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3em;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .flashcard-front {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            font-weight: bold;
+        }
+
+        .flashcard-back {
+            background: white;
+            color: #333;
+            transform: rotateY(180deg);
+            border: 3px solid #667eea;
+        }
+
+        .toggle-flashcard-btn {
+            background: #f5576c;
+            color: white;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            margin: 20px 0;
+            font-size: 1.1em;
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+            .nav-tabs, .print-btn, .submit-btn, .toggle-flashcard-btn {
+                display: none;
+            }
+            .tab-content {
+                display: block !important;
+                page-break-after: always;
+            }
+        }
+
+        .info-box {
+            background: #fff3cd;
+            border-left: 5px solid #ffc107;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+
+        .info-box strong {
+            color: #856404;
+        }
+
+        /* Labeling Exercise Styles */
+        .labeling-container {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin: 30px 0;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .labeling-title {
+            font-size: 1.5em;
+            color: #667eea;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        .diagram-container {
+            position: relative;
+            width: 100%;
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 15px;
+        }
+
+        .diagram-image {
+            width: 100%;
+            border-radius: 10px;
+            display: block;
+        }
+
+        .label-options {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 20px 0;
+            justify-content: center;
+        }
+
+        .label-item {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 20px;
+            border-radius: 20px;
+            cursor: move;
+            font-weight: 600;
+            transition: transform 0.3s ease;
+            user-select: none;
+        }
+
+        .label-item:hover {
+            transform: scale(1.05);
+        }
+
+        .label-item.dragging {
+            opacity: 0.5;
+        }
+
+        .label-item.placed {
+            background: #28a745;
+            cursor: default;
+        }
+
+        .drop-zone {
+            position: absolute;
+            width: 120px;
+            height: 40px;
+            border: 2px dashed #667eea;
+            background: rgba(255,255,255,0.9);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9em;
+            color: #666;
+            transition: all 0.3s ease;
+        }
+
+        .drop-zone.drag-over {
+            background: rgba(102, 126, 234, 0.2);
+            border-color: #764ba2;
+            border-style: solid;
+        }
+
+        .drop-zone.filled {
+            background: #28a745;
+            color: white;
+            border-color: #28a745;
+            border-style: solid;
+        }
+
+        .drop-zone.incorrect {
+            background: #dc3545;
+            color: white;
+            border-color: #dc3545;
+            border-style: solid;
+        }
+
+        .check-answers-btn {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 25px;
+            font-size: 1.2em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+            margin: 20px auto;
+            display: block;
+        }
+
+        .check-answers-btn:hover {
+            transform: scale(1.05);
+        }
+
+        .reset-btn {
+            background: #6c757d;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 20px;
+            font-size: 1.1em;
+            cursor: pointer;
+            margin: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        .reset-btn:hover {
+            transform: scale(1.05);
+        }
+
+        .exercise-result {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            font-size: 1.3em;
+            margin: 20px 0;
+            display: none;
+        }
+
+        .exercise-result.show {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .svg-container {
+            width: 100%;
+            max-width: 700px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .interactive-map {
+            width: 100%;
+            height: auto;
+        }
+
+        .clickable-region {
+            cursor: pointer;
+            transition: fill 0.3s ease;
+        }
+
+        .clickable-region:hover {
+            opacity: 0.7;
+        }
+
+        .clickable-region.correct {
+            fill: #28a745 !important;
+        }
+
+        .clickable-region.incorrect {
+            fill: #dc3545 !important;
+        }
+
+        .continent-label-input {
+            position: absolute;
+            background: white;
+            border: 2px solid #667eea;
+            border-radius: 8px;
+            padding: 8px;
+            font-size: 0.9em;
+            z-index: 10;
+        }
+
+        .instruction-box {
+            background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px 0;
+            border-left: 5px solid #667eea;
+        }
+
+        .instruction-box h4 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .instruction-box p {
+            color: #555;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🌍 Grade 5 Midterm Exam Prep 🌍</h1>
+            <p>Complete Study Guide for Geography, Physical World & Human World</p>
+            <p style="font-size: 0.9em; margin-top: 10px;">Exam Date: January 2026</p>
+        </div>
+
+        <div class="nav-tabs">
+            <button class="nav-tab active" onclick="showTab('vocabulary')">📚 Vocabulary (18 Terms)</button>
+            <button class="nav-tab" onclick="showTab('government')">🏛️ Government & Economics</button>
+            <button class="nav-tab" onclick="showTab('culture')">🌏 Culture & Population</button>
+            <button class="nav-tab" onclick="showTab('labeling')">🏷️ Labeling Practice</button>
+            <button class="nav-tab" onclick="showTab('practice')">✍️ Practice Exam</button>
+        </div>
+
+        <!-- TAB 1: VOCABULARY -->
+        <div id="vocabulary" class="tab-content active">
+            <h2 class="section-title">📚 Master Vocabulary Definitions</h2>
+            <p style="font-size: 1.1em; color: #666; margin-bottom: 30px;">
+                <strong>Note:</strong> 12 of these 18 terms will appear on your exam. Study them all!
+            </p>
+            
+            <button class="toggle-flashcard-btn" onclick="toggleFlashcardMode()">🔄 Switch to Flashcard Mode</button>
+            <button class="print-btn" onclick="window.print()">🖨️ Print Vocabulary List</button>
+
+            <div id="vocabList" class="vocab-grid">
+                <!-- Vocabulary cards will be populated by JavaScript -->
+            </div>
+        </div>
+
+        <!-- TAB 2: GOVERNMENT & ECONOMICS -->
+        <div id="government" class="tab-content">
+            <h2 class="section-title">🏛️ Government & Economics Quick Guide</h2>
+            
+            <h3 style="color: #667eea; margin: 30px 0 20px 0; font-size: 1.8em;">Types of Government</h3>
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>Government Type</th>
+                        <th>Definition</th>
+                        <th>Advantage</th>
+                        <th>Disadvantage</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Democracy</strong></td>
+                        <td>A system where citizens have the right to vote for their leaders and participate in decision-making</td>
+                        <td class="advantage">✓ People have freedom and rights<br>✓ Citizens can vote and choose leaders</td>
+                        <td class="disadvantage">✗ Decisions can take a long time<br>✗ Not everyone may agree</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Dictatorship</strong></td>
+                        <td>A system where one person has absolute power to rule and control the government</td>
+                        <td class="advantage">✓ Decisions are made quickly<br>✓ Strong leadership in crisis</td>
+                        <td class="disadvantage">✗ No freedom or rights for citizens<br>✗ Leader can abuse power</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Monarchy</strong></td>
+                        <td>A system where leadership is passed down through heredity (from older to younger generations in a royal family)</td>
+                        <td class="advantage">✓ Stable leadership over generations<br>✓ Clear line of succession</td>
+                        <td class="disadvantage">✗ Leaders are born into power, not elected<br>✗ May not represent the people's wishes</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 style="color: #667eea; margin: 40px 0 20px 0; font-size: 1.8em;">Types of Economies</h3>
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>Economy Type</th>
+                        <th>Definition</th>
+                        <th>Key Features</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Traditional Economy</strong></td>
+                        <td>Resources are distributed mainly through families; people produce what they need</td>
+                        <td>• Based on customs and traditions<br>• Farming, hunting, and gathering<br>• Little change over time</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Market Economy</strong></td>
+                        <td>Most of the means of production (businesses, factories) are privately owned</td>
+                        <td>• Supply and demand determine prices<br>• Competition between businesses<br>• Freedom to choose careers and products</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Command Economy</strong></td>
+                        <td>The government owns the means of production and makes all economic decisions</td>
+                        <td>• Government controls what is produced<br>• Limited private business<br>• Government sets prices</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Mixed Economy</strong></td>
+                        <td>A combination where parts may be privately owned and parts may be owned by government</td>
+                        <td>• Blend of market and command systems<br>• Most countries use this system<br>• Government regulates some industries</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="concept-box">
+                <h3>📊 Economic Terms to Know</h3>
+                <ul>
+                    <li><strong>GDP (Gross Domestic Product):</strong> The total value of all goods and services produced in a country</li>
+                    <li><strong>Standard of Living:</strong> The level at which a person, group, or nation lives as measured by how well needs are met</li>
+                    <li><strong>Export:</strong> To send a product to another country to sell</li>
+                    <li><strong>Import:</strong> To bring a product into a country from another country</li>
+                    <li><strong>Factors of Production:</strong> Land, Labor, Capital, and Entrepreneurs</li>
+                    <li><strong>Developed Countries:</strong> Industrialized countries with strong economies and high standard of living</li>
+                    <li><strong>Free Trade:</strong> When countries decide to set few or no tariffs or quotas</li>
+                </ul>
+            </div>
+
+            <div class="info-box">
+                <strong>💡 Bonus Question Prep:</strong> "Which economy is the fairest and why?"<br>
+                <em>Sample Answer:</em> A mixed economy is often considered the fairest because it balances freedom for businesses with government protection for citizens. It allows people to start businesses and make choices while the government can help people in need and prevent unfair practices.
+            </div>
+
+            <button class="print-btn" onclick="window.print()">🖨️ Print Government & Economics Guide</button>
+        </div>
+
+        <!-- TAB 3: CULTURE & POPULATION -->
+        <div id="culture" class="tab-content">
+            <h2 class="section-title">🌏 Culture & Population Essentials</h2>
+
+            <div class="concept-box">
+                <h3>👥 Population Concepts</h3>
+                <ul>
+                    <li><strong>Doubling Time:</strong> How long it takes for a population to become twice as big</li>
+                    <li><strong>Death Rate:</strong> The number of deaths in a certain area at a given time</li>
+                    <li><strong>Birth Rate:</strong> The number of births in a certain area at a given time</li>
+                    <li><strong>Population Density:</strong> How many people live in a specific area</li>
+                    <li><strong>Urban:</strong> Densely populated places like cities and towns</li>
+                    <li><strong>Rural:</strong> Sparsely populated areas with more open land and farms</li>
+                    <li><strong>Megalopolis:</strong> A very large city or group of nearby cities that have grown so much they almost connect</li>
+                </ul>
+            </div>
+
+            <div class="concept-box">
+                <h3>🚶 Migration Terms</h3>
+                <ul>
+                    <li><strong>Emigrate:</strong> To leave your home country to live in another country</li>
+                    <li><strong>Immigrate:</strong> To come to a new country to live there</li>
+                    <li><strong>Refugee:</strong> A person who has to leave their home country because it is unsafe due to war or violence</li>
+                    <li><strong>Push Factors:</strong> Reasons that make people want to leave their home (war, poverty, natural disasters)</li>
+                    <li><strong>Pull Factors:</strong> Reasons that attract people to a new place (better jobs, safety, education)</li>
+                </ul>
+            </div>
+
+            <div class="concept-box">
+                <h3>🎭 Culture & Cultural Blending</h3>
+                <ul>
+                    <li><strong>Culture:</strong> The set of beliefs, behaviors, and traits shared by a group of people</li>
+                    <li><strong>Elements of Culture:</strong> Language, religion, arts, sports, food, traditions, customs</li>
+                    <li><strong>Customs:</strong> The usual ways of doing things in a culture</li>
+                    <li><strong>Dialect:</strong> A regional variety of language with unique features</li>
+                </ul>
+            </div>
+
+            <h3 style="color: #f5576c; margin: 30px 0 20px 0; font-size: 1.6em;">Cultural Blending</h3>
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>Aspect</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Definition</strong></td>
+                        <td>When people from different cultures move to the same place and their traditions blend together</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Advantage</strong></td>
+                        <td class="advantage">✓ Creates new ideas and traditions<br>✓ People learn from each other<br>✓ More diversity and understanding</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Disadvantage</strong></td>
+                        <td class="disadvantage">✗ Traditional cultures may be lost<br>✗ Can cause conflict between groups<br>✗ Some people may feel their culture is threatened</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="concept-box">
+                <h3>✝️ Religion's Impact on Culture</h3>
+                <p><strong>Religion has a major influence on how people of a culture see the world.</strong> Religion affects:</p>
+                <ul>
+                    <li>What holidays people celebrate</li>
+                    <li>What foods people eat (or don't eat)</li>
+                    <li>How people dress</li>
+                    <li>Moral values and beliefs</li>
+                    <li>Art, music, and architecture</li>
+                    <li>Laws and government (in some countries)</li>
+                </ul>
+            </div>
+
+            <div class="concept-box">
+                <h3>🌍 Globalization</h3>
+                <p><strong>Globalization:</strong> The increasing connection and interaction between people, businesses, and countries around the world through trade, technology, and communication.</p>
+                <ul>
+                    <li><strong>Examples:</strong> Internet connecting people worldwide, international trade, social media, global brands</li>
+                    <li><strong>Effects:</strong> Ideas spread quickly, cultures mix, economies are connected</li>
+                </ul>
+            </div>
+
+            <div class="concept-box">
+                <h3>🏠 Human Rights</h3>
+                <p><strong>Human Right:</strong> Basic freedoms and protections that every person deserves, no matter where they live.</p>
+                <ul>
+                    <li>Right to life, liberty, and security</li>
+                    <li>Freedom from slavery and torture</li>
+                    <li>Freedom of thought and expression</li>
+                    <li>Right to education</li>
+                    <li>Right to work and fair wages</li>
+                </ul>
+            </div>
+
+            <div class="info-box">
+                <strong>💡 Bonus Question Prep:</strong> "Overpopulation's Societal and Environmental Impacts"<br><br>
+                <strong>Societal Impacts:</strong>
+                <ul style="margin-left: 25px; margin-top: 10px;">
+                    <li>Need for more schools, houses, and jobs</li>
+                    <li>Crowded cities and traffic congestion</li>
+                    <li>Strain on healthcare systems</li>
+                    <li>Increased competition for resources</li>
+                    <li>Potential for poverty and unemployment</li>
+                </ul>
+                <strong>Environmental Impacts:</strong>
+                <ul style="margin-left: 25px; margin-top: 10px;">
+                    <li>More pollution (air, water, land)</li>
+                    <li>Deforestation for housing and farming</li>
+                    <li>Loss of natural habitats and wildlife</li>
+                    <li>Depletion of natural resources</li>
+                    <li>Climate change from increased emissions</li>
+                </ul>
+            </div>
+
+            <button class="print-btn" onclick="window.print()">🖨️ Print Culture & Population Guide</button>
+        </div>
+
+        <!-- TAB 4: LABELING PRACTICE -->
+        <div id="labeling" class="tab-content">
+            <h2 class="section-title">🏷️ Interactive Labeling Practice</h2>
+            <p style="font-size: 1.1em; color: #666; margin-bottom: 30px;">
+                <strong>Practice labeling diagrams by dragging labels to the correct locations!</strong><br>
+                These exercises cover everything you need to know for the exam.
+            </p>
+
+            <!-- Exercise 1: Continents and Oceans -->
+            <div class="labeling-container">
+                <div class="labeling-title">🌍 Exercise 1: Continents and Oceans</div>
+                <div class="instruction-box">
+                    <h4>📝 Instructions:</h4>
+                    <p>Drag each continent and ocean name to the correct location on the map. Click "Check Answers" when done!</p>
+                </div>
+
+                <div class="diagram-container" style="position: relative;">
+                    <svg viewBox="0 0 800 400" class="interactive-map" id="worldMap">
+                        <!-- Simplified world map with clickable regions -->
+                        <rect width="800" height="400" fill="#e3f2fd"/>
+                        
+                        <!-- Oceans (light blue) -->
+                        <rect x="0" y="0" width="150" height="400" fill="#b3e5fc" class="ocean-region" data-name="Pacific Ocean"/>
+                        <rect x="650" y="0" width="150" height="400" fill="#b3e5fc" class="ocean-region" data-name="Pacific Ocean"/>
+                        <rect x="200" y="0" width="180" height="400" fill="#b3e5fc" class="ocean-region" data-name="Atlantic Ocean"/>
+                        <rect x="420" y="0" width="150" height="400" fill="#b3e5fc" class="ocean-region" data-name="Indian Ocean"/>
+                        <rect x="350" y="0" width="100" height="80" fill="#b3e5fc" class="ocean-region" data-name="Arctic Ocean"/>
+                        <rect x="350" y="320" width="100" height="80" fill="#b3e5fc" class="ocean-region" data-name="Southern Ocean"/>
+                        
+                        <!-- Continents (various colors) -->
+                        <!-- North America -->
+                        <path d="M 120 80 L 200 80 L 220 150 L 180 200 L 140 180 Z" fill="#90ee90" class="continent-region" data-name="North America"/>
+                        <!-- South America -->
+                        <path d="M 180 210 L 220 210 L 210 300 L 170 290 Z" fill="#ffeb3b" class="continent-region" data-name="South America"/>
+                        <!-- Europe -->
+                        <path d="M 380 90 L 430 85 L 440 140 L 400 145 Z" fill="#ff9800" class="continent-region" data-name="Europe"/>
+                        <!-- Africa -->
+                        <path d="M 390 160 L 460 155 L 480 280 L 410 290 Z" fill="#8d6e63" class="continent-region" data-name="Africa"/>
+                        <!-- Asia -->
+                        <path d="M 450 70 L 620 75 L 630 190 L 470 185 Z" fill="#ce93d8" class="continent-region" data-name="Asia"/>
+                        <!-- Australia -->
+                        <path d="M 570 250 L 640 255 L 635 310 L 565 305 Z" fill="#ef5350" class="continent-region" data-name="Australia"/>
+                        <!-- Antarctica -->
+                        <rect x="250" y="340" width="300" height="50" fill="#ffffff" class="continent-region" data-name="Antarctica"/>
+                    </svg>
+
+                    <!-- Drop zones for continents and oceans -->
+                    <div class="drop-zone" id="drop-na" style="top: 100px; left: 150px;" data-answer="North America"></div>
+                    <div class="drop-zone" id="drop-sa" style="top: 240px; left: 180px;" data-answer="South America"></div>
+                    <div class="drop-zone" id="drop-eu" style="top: 100px; left: 400px;" data-answer="Europe"></div>
+                    <div class="drop-zone" id="drop-af" style="top: 210px; left: 420px;" data-answer="Africa"></div>
+                    <div class="drop-zone" id="drop-as" style="top: 120px; left: 540px;" data-answer="Asia"></div>
+                    <div class="drop-zone" id="drop-au" style="top: 270px; left: 590px;" data-answer="Australia"></div>
+                    <div class="drop-zone" id="drop-an" style="top: 350px; left: 380px;" data-answer="Antarctica"></div>
+                    
+                    <div class="drop-zone" id="drop-pacific" style="top: 200px; left: 80px;" data-answer="Pacific Ocean"></div>
+                    <div class="drop-zone" id="drop-atlantic" style="top: 200px; left: 270px;" data-answer="Atlantic Ocean"></div>
+                    <div class="drop-zone" id="drop-indian" style="top: 200px; left: 470px;" data-answer="Indian Ocean"></div>
+                    <div class="drop-zone" id="drop-arctic" style="top: 30px; left: 380px;" data-answer="Arctic Ocean"></div>
+                    <div class="drop-zone" id="drop-southern" style="top: 320px; left: 280px;" data-answer="Southern Ocean"></div>
+                </div>
+
+                <div class="label-options" id="continentLabels">
+                    <div class="label-item" draggable="true">North America</div>
+                    <div class="label-item" draggable="true">South America</div>
+                    <div class="label-item" draggable="true">Europe</div>
+                    <div class="label-item" draggable="true">Africa</div>
+                    <div class="label-item" draggable="true">Asia</div>
+                    <div class="label-item" draggable="true">Australia</div>
+                    <div class="label-item" draggable="true">Antarctica</div>
+                    <div class="label-item" draggable="true">Pacific Ocean</div>
+                    <div class="label-item" draggable="true">Atlantic Ocean</div>
+                    <div class="label-item" draggable="true">Indian Ocean</div>
+                    <div class="label-item" draggable="true">Arctic Ocean</div>
+                    <div class="label-item" draggable="true">Southern Ocean</div>
+                </div>
+
+                <button class="check-answers-btn" onclick="checkContinentsAnswers()">Check Answers</button>
+                <button class="reset-btn" onclick="resetContinentsExercise()">Reset Exercise</button>
+                <div class="exercise-result" id="continentResult"></div>
+            </div>
+
+            <!-- Exercise 2: Earth's Layers -->
+            <div class="labeling-container">
+                <div class="labeling-title">🌋 Exercise 2: Earth's Layers</div>
+                <div class="instruction-box">
+                    <h4>📝 Instructions:</h4>
+                    <p>Drag each layer name to the correct position on the Earth diagram.</p>
+                </div>
+
+                <div class="diagram-container" style="position: relative; padding-bottom: 100%;">
+                    <svg viewBox="0 0 400 400" style="position: absolute; width: 100%; height: 100%;">
+                        <!-- Earth cross-section -->
+                        <circle cx="200" cy="200" r="180" fill="#8B4513" stroke="#333" stroke-width="2"/>
+                        <circle cx="200" cy="200" r="140" fill="#FF6347" stroke="#333" stroke-width="2"/>
+                        <circle cx="200" cy="200" r="90" fill="#FFA500" stroke="#333" stroke-width="2"/>
+                        <circle cx="200" cy="200" r="50" fill="#FFD700" stroke="#333" stroke-width="2"/>
+                        
+                        <!-- Labels pointing to layers -->
+                        <line x1="200" y1="20" x2="200" y2="60" stroke="#333" stroke-width="2"/>
+                        <line x1="200" y1="60" x2="200" y2="110" stroke="#333" stroke-width="2"/>
+                        <line x1="200" y1="110" x2="200" y2="150" stroke="#333" stroke-width="2"/>
+                        <line x1="200" y1="150" x2="200" y2="200" stroke="#333" stroke-width="2"/>
+                    </svg>
+
+                    <!-- Drop zones -->
+                    <div class="drop-zone" id="drop-crust" style="position: absolute; top: 5%; left: 38%;" data-answer="Crust"></div>
+                    <div class="drop-zone" id="drop-mantle" style="position: absolute; top: 25%; left: 38%;" data-answer="Mantle"></div>
+                    <div class="drop-zone" id="drop-outer-core" style="position: absolute; top: 45%; left: 35%;" data-answer="Outer Core"></div>
+                    <div class="drop-zone" id="drop-inner-core" style="position: absolute; top: 70%; left: 35%;" data-answer="Inner Core"></div>
+                </div>
+
+                <div class="label-options" id="earthLayersLabels">
+                    <div class="label-item" draggable="true">Crust</div>
+                    <div class="label-item" draggable="true">Mantle</div>
+                    <div class="label-item" draggable="true">Outer Core</div>
+                    <div class="label-item" draggable="true">Inner Core</div>
+                </div>
+
+                <button class="check-answers-btn" onclick="checkEarthLayersAnswers()">Check Answers</button>
+                <button class="reset-btn" onclick="resetEarthLayersExercise()">Reset Exercise</button>
+                <div class="exercise-result" id="earthLayersResult"></div>
+            </div>
+
+            <!-- Exercise 3: Water Cycle -->
+            <div class="labeling-container">
+                <div class="labeling-title">💧 Exercise 3: Water Cycle</div>
+                <div class="instruction-box">
+                    <h4>📝 Instructions:</h4>
+                    <p>Drag each process name to the correct part of the water cycle diagram.</p>
+                </div>
+
+                <div class="diagram-container" style="position: relative; padding-bottom: 75%;">
+                    <svg viewBox="0 0 600 450" style="position: absolute; width: 100%; height: 100%;">
+                        <!-- Sky -->
+                        <rect width="600" height="200" fill="#87CEEB"/>
+                        <!-- Ground -->
+                        <rect y="200" width="600" height="250" fill="#90EE90"/>
+                        
+                        <!-- Sun -->
+                        <circle cx="500" cy="80" r="40" fill="#FFD700"/>
+                        
+                        <!-- Ocean -->
+                        <rect x="400" y="250" width="180" height="200" fill="#1E90FF"/>
+                        
+                        <!-- Mountain -->
+                        <path d="M 50 450 L 150 200 L 250 450 Z" fill="#8B4513"/>
+                        
+                        <!-- Clouds -->
+                        <ellipse cx="150" cy="100" rx="50" ry="30" fill="#FFFFFF"/>
+                        <ellipse cx="180" cy="90" rx="40" ry="25" fill="#FFFFFF"/>
+                        <ellipse cx="120" cy="90" rx="40" ry="25" fill="#FFFFFF"/>
+                        
+                        <!-- Rain -->
+                        <line x1="140" y1="130" x2="135" y2="170" stroke="#4682B4" stroke-width="3"/>
+                        <line x1="160" y1="130" x2="155" y2="170" stroke="#4682B4" stroke-width="3"/>
+                        <line x1="180" y1="130" x2="175" y2="170" stroke="#4682B4" stroke-width="3"/>
+                        
+                        <!-- Water vapor rising -->
+                        <path d="M 490 250 Q 495 220 500 190" stroke="#87CEEB" stroke-width="3" fill="none" stroke-dasharray="5,5"/>
+                        <path d="M 510 250 Q 515 220 520 190" stroke="#87CEEB" stroke-width="3" fill="none" stroke-dasharray="5,5"/>
+                        
+                        <!-- River -->
+                        <path d="M 150 250 Q 200 280 300 290 Q 400 295 450 280" stroke="#1E90FF" stroke-width="15" fill="none"/>
+                    </svg>
+
+                    <!-- Drop zones -->
+                    <div class="drop-zone" id="drop-evaporation" style="position: absolute; top: 45%; left: 75%;" data-answer="Evaporation"></div>
+                    <div class="drop-zone" id="drop-condensation" style="position: absolute; top: 18%; left: 20%;" data-answer="Condensation"></div>
+                    <div class="drop-zone" id="drop-precipitation" style="position: absolute; top: 35%; left: 20%;" data-answer="Precipitation"></div>
+                    <div class="drop-zone" id="drop-collection" style="position: absolute; top: 62%; left: 45%;" data-answer="Collection"></div>
+                </div>
+
+                <div class="label-options" id="waterCycleLabels">
+                    <div class="label-item" draggable="true">Evaporation</div>
+                    <div class="label-item" draggable="true">Condensation</div>
+                    <div class="label-item" draggable="true">Precipitation</div>
+                    <div class="label-item" draggable="true">Collection</div>
+                </div>
+
+                <button class="check-answers-btn" onclick="checkWaterCycleAnswers()">Check Answers</button>
+                <button class="reset-btn" onclick="resetWaterCycleExercise()">Reset Exercise</button>
+                <div class="exercise-result" id="waterCycleResult"></div>
+            </div>
+
+            <!-- Exercise 4: Map Parts -->
+            <div class="labeling-container">
+                <div class="labeling-title">🗺️ Exercise 4: Parts of a Map</div>
+                <div class="instruction-box">
+                    <h4>📝 Instructions:</h4>
+                    <p>Drag each map element name to identify the correct parts of the map.</p>
+                </div>
+
+                <div class="diagram-container" style="position: relative; padding-bottom: 80%;">
+                    <svg viewBox="0 0 500 400" style="position: absolute; width: 100%; height: 100%;">
+                        <!-- Map border -->
+                        <rect x="10" y="10" width="480" height="380" fill="#F5F5DC" stroke="#333" stroke-width="2"/>
+                        
+                        <!-- Title -->
+                        <text x="250" y="40" text-anchor="middle" font-size="24" font-weight="bold" fill="#333">Treasure Island Map</text>
+                        
+                        <!-- Compass Rose -->
+                        <g transform="translate(70, 100)">
+                            <circle r="30" fill="white" stroke="#333" stroke-width="2"/>
+                            <text y="-15" text-anchor="middle" font-size="16" font-weight="bold">N</text>
+                            <text y="25" text-anchor="middle" font-size="12">S</text>
+                            <text x="-20" y="5" text-anchor="middle" font-size="12">W</text>
+                            <text x="20" y="5" text-anchor="middle" font-size="12">E</text>
+                            <line x1="0" y1="-25" x2="0" y2="25" stroke="#333" stroke-width="2"/>
+                            <line x1="-25" y1="0" x2="25" y2="0" stroke="#333" stroke-width="2"/>
+                        </g>
+                        
+                        <!-- Scale Bar -->
+                        <g transform="translate(350, 350)">
+                            <rect width="100" height="20" fill="white" stroke="#333" stroke-width="2"/>
+                            <rect width="50" height="20" fill="#333"/>
+                            <text x="50" y="40" text-anchor="middle" font-size="12">0    50    100 miles</text>
+                        </g>
+                        
+                        <!-- Legend/Key -->
+                        <g transform="translate(380, 80)">
+                            <rect width="90" height="120" fill="white" stroke="#333" stroke-width="2"/>
+                            <text x="45" y="20" text-anchor="middle" font-size="14" font-weight="bold">Legend</text>
+                            <circle cx="20" cy="40" r="5" fill="red"/>
+                            <text x="35" y="45" font-size="10">City</text>
+                            <rect x="15" y="55" width="10" height="10" fill="blue"/>
+                            <text x="35" y="65" font-size="10">Water</text>
+                            <path d="M 15 75 L 20 80 L 25 75" fill="green"/>
+                            <text x="35" y="82" font-size="10">Mountain</text>
+                            <line x1="15" y1="95" x2="25" y2="95" stroke="brown" stroke-width="2"/>
+                            <text x="35" y="98" font-size="10">Road</text>
+                        </g>
+                        
+                        <!-- Some map content -->
+                        <circle cx="200" cy="180" r="8" fill="red"/>
+                        <rect x="150" y="250" width="100" height="60" fill="blue"/>
+                        <path d="M 250 150 L 280 120 L 310 150" fill="green"/>
+                    </svg>
+
+                    <!-- Drop zones -->
+                    <div class="drop-zone" id="drop-title" style="position: absolute; top: 3%; left: 38%;" data-answer="Title"></div>
+                    <div class="drop-zone" id="drop-compass" style="position: absolute; top: 22%; left: 8%;" data-answer="Compass Rose"></div>
+                    <div class="drop-zone" id="drop-scale" style="position: absolute; top: 85%; left: 65%;" data-answer="Scale Bar"></div>
+                    <div class="drop-zone" id="drop-key" style="position: absolute; top: 30%; left: 72%;" data-answer="Key/Legend"></div>
+                </div>
+
+                <div class="label-options" id="mapPartsLabels">
+                    <div class="label-item" draggable="true">Title</div>
+                    <div class="label-item" draggable="true">Compass Rose</div>
+                    <div class="label-item" draggable="true">Scale Bar</div>
+                    <div class="label-item" draggable="true">Key/Legend</div>
+                </div>
+
+                <button class="check-answers-btn" onclick="checkMapPartsAnswers()">Check Answers</button>
+                <button class="reset-btn" onclick="resetMapPartsExercise()">Reset Exercise</button>
+                <div class="exercise-result" id="mapPartsResult"></div>
+            </div>
+
+            <div class="info-box" style="margin-top: 40px;">
+                <strong>💡 Study Tip:</strong> Practice these labeling exercises multiple times until you can complete them without hesitation. On the exam, you'll need to label diagrams quickly and accurately!
+            </div>
+        </div>
+
+        <!-- TAB 5: PRACTICE EXAM -->
+        <div id="practice" class="tab-content">
+            <h2 class="section-title">✍️ Practice Midterm Exam</h2>
+            <p style="font-size: 1.1em; color: #666; margin-bottom: 20px;">
+                Complete this practice exam to test your knowledge. There are 55 questions covering all topics.
+            </p>
+            
+            <div class="quiz-container" id="quizContainer">
+                <!-- Questions will be populated by JavaScript -->
+            </div>
+
+            <button class="submit-btn" onclick="submitQuiz()">Submit Exam</button>
+            
+            <div class="score-display" id="scoreDisplay">
+                <h2>Your Score: <span id="scoreText"></span></h2>
+                <p id="feedbackText"></p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Vocabulary terms with definitions
+        const vocabulary = [
+            {
+                term: "Geography",
+                definition: "The study of Earth's people, places, environments, and the relationships between people and their environments"
+            },
+            {
+                term: "Landscape",
+                definition: "The portions of Earth's surface that can be viewed at one time from another location"
+            },
+            {
+                term: "Relative Location",
+                definition: "The location of one place compared to another place"
+            },
+            {
+                term: "Absolute Location",
+                definition: "The exact location of a place using coordinates (latitude and longitude)"
+            },
+            {
+                term: "Latitude",
+                definition: "The lines on a map that run east to west"
+            },
+            {
+                term: "Equator",
+                definition: "A line of latitude that runs around the middle of the Earth at 0 degrees"
+            },
+            {
+                term: "Landform",
+                definition: "The shape and nature of the land (mountains, valleys, plains, etc.)"
+            },
+            {
+                term: "Region",
+                definition: "A group of places that are close to one another and share some characteristics"
+            },
+            {
+                term: "Climate",
+                definition: "The average weather in an area over a long period of time"
+            },
+            {
+                term: "Resources",
+                definition: "Materials that can be used to produce crops or other products"
+            },
+            {
+                term: "Glacier",
+                definition: "Huge, slow-moving sheets of ice that can shape the land as they move"
+            },
+            {
+                term: "Isthmus",
+                definition: "A narrow strip of land that connects two larger pieces of land and has water on both sides"
+            },
+            {
+                term: "Plateau",
+                definition: "Flat areas of land that are higher than the land around them, often with steep sides"
+            },
+            {
+                term: "Urban",
+                definition: "Densely populated places like cities and towns"
+            },
+            {
+                term: "Rural",
+                definition: "Sparsely populated areas with more open land and farms"
+            },
+            {
+                term: "Doubling Time",
+                definition: "How long it takes for a population to become twice as big"
+            },
+            {
+                term: "Human Right",
+                definition: "Basic freedoms and protections that every person deserves, no matter where they live"
+            },
+            {
+                term: "Globalization",
+                definition: "The increasing connection and interaction between people, businesses, and countries around the world through trade, technology, and communication"
+            }
+        ];
+
+        // Practice exam questions
+        const examQuestions = [
+            // VOCABULARY SECTION (12 questions)
+            {
+                question: "What is geography?",
+                options: [
+                    "The study of rocks and minerals",
+                    "The study of Earth's people, places, environments, and relationships",
+                    "The study of ancient civilizations",
+                    "The study of space and planets"
+                ],
+                correct: 1
+            },
+            {
+                question: "What does 'doubling time' mean?",
+                options: [
+                    "The time it takes for people to migrate",
+                    "How long it takes for a population to become twice as big",
+                    "The number of babies born each day",
+                    "The time between birth and death"
+                ],
+                correct: 1
+            },
+            {
+                question: "Urban areas are:",
+                options: [
+                    "Sparsely populated with farms",
+                    "Densely populated places like cities and towns",
+                    "Areas with no people",
+                    "Mountain regions"
+                ],
+                correct: 1
+            },
+            {
+                question: "What is a glacier?",
+                options: [
+                    "A type of mountain",
+                    "A fast-moving river",
+                    "Huge, slow-moving sheets of ice",
+                    "A volcanic crater"
+                ],
+                correct: 2
+            },
+            {
+                question: "Climate is:",
+                options: [
+                    "Today's weather",
+                    "The average weather over a long period of time",
+                    "The temperature right now",
+                    "Only about rainfall"
+                ],
+                correct: 1
+            },
+            {
+                question: "An isthmus is:",
+                options: [
+                    "A large island",
+                    "A deep ocean trench",
+                    "A narrow strip of land connecting two larger land areas with water on both sides",
+                    "A type of mountain"
+                ],
+                correct: 2
+            },
+            {
+                question: "What is relative location?",
+                options: [
+                    "The exact coordinates of a place",
+                    "The location of one place compared to another place",
+                    "A place on a map",
+                    "The distance from the equator"
+                ],
+                correct: 1
+            },
+            {
+                question: "Globalization means:",
+                options: [
+                    "Making the Earth round",
+                    "Only trading with your own country",
+                    "Increasing connection between people and countries worldwide",
+                    "Staying isolated from other cultures"
+                ],
+                correct: 2
+            },
+            {
+                question: "A plateau is:",
+                options: [
+                    "A low valley",
+                    "Flat land higher than surrounding areas",
+                    "A type of river",
+                    "An ocean floor"
+                ],
+                correct: 1
+            },
+            {
+                question: "Human rights are:",
+                options: [
+                    "Rights only for adults",
+                    "Basic freedoms every person deserves",
+                    "Laws that change by country",
+                    "Rights you earn through work"
+                ],
+                correct: 1
+            },
+            {
+                question: "Rural areas are:",
+                options: [
+                    "Densely populated cities",
+                    "Sparsely populated areas with farms and open land",
+                    "Underground caves",
+                    "Ocean regions"
+                ],
+                correct: 1
+            },
+            {
+                question: "Resources are:",
+                options: [
+                    "Only money and gold",
+                    "Materials that can be used to produce crops or products",
+                    "Things that cannot be used",
+                    "Only water"
+                ],
+                correct: 1
+            },
+
+            // CONTINENTS & OCEANS (3 questions)
+            {
+                question: "How many continents are there?",
+                options: ["5", "6", "7", "8"],
+                correct: 2
+            },
+            {
+                question: "What are the five major oceans?",
+                options: [
+                    "Atlantic, Pacific, Indian, Arctic, Mediterranean",
+                    "Pacific, Atlantic, Indian, Southern, Arctic",
+                    "Pacific, Atlantic, Caribbean, Indian, Arctic",
+                    "Atlantic, Pacific, Arctic, Baltic, Indian"
+                ],
+                correct: 1
+            },
+            {
+                question: "Which continent is the largest?",
+                options: ["Africa", "North America", "Asia", "Europe"],
+                correct: 2
+            },
+
+            // EARTH SUBSYSTEMS (4 questions)
+            {
+                question: "The hydrosphere includes:",
+                options: [
+                    "All the air around Earth",
+                    "All the water on Earth",
+                    "All the land on Earth",
+                    "All living things"
+                ],
+                correct: 1
+            },
+            {
+                question: "The biosphere is:",
+                options: [
+                    "The layer of air",
+                    "All the water",
+                    "All living things",
+                    "The Earth's crust"
+                ],
+                correct: 2
+            },
+            {
+                question: "About what percent of Earth's surface is water?",
+                options: ["30%", "50%", "70%", "90%"],
+                correct: 2
+            },
+            {
+                question: "The lithosphere includes:",
+                options: [
+                    "Only the oceans",
+                    "Earth's crust including land and ocean floors",
+                    "The atmosphere",
+                    "All plants and animals"
+                ],
+                correct: 1
+            },
+
+            // WATER CYCLE (4 questions)
+            {
+                question: "During evaporation:",
+                options: [
+                    "Water falls from clouds",
+                    "Water turns into vapor and rises",
+                    "Water collects in rivers",
+                    "Clouds form"
+                ],
+                correct: 1
+            },
+            {
+                question: "Condensation is when:",
+                options: [
+                    "Water evaporates",
+                    "Water vapor cools and forms clouds",
+                    "Rain falls",
+                    "Water collects in lakes"
+                ],
+                correct: 1
+            },
+            {
+                question: "Precipitation includes:",
+                options: [
+                    "Only rain",
+                    "Only snow",
+                    "Rain, snow, and hail",
+                    "Only clouds"
+                ],
+                correct: 2
+            },
+            {
+                question: "Collection in the water cycle means:",
+                options: [
+                    "Clouds forming",
+                    "Water evaporating",
+                    "Water gathering in rivers, lakes, and oceans",
+                    "Rain falling"
+                ],
+                correct: 2
+            },
+
+            // EARTH'S LAYERS (3 questions)
+            {
+                question: "What are the four main layers of Earth?",
+                options: [
+                    "Crust, mantle, outer core, inner core",
+                    "Surface, middle, bottom, center",
+                    "Land, water, air, life",
+                    "Rock, soil, magma, lava"
+                ],
+                correct: 0
+            },
+            {
+                question: "The Earth's crust is:",
+                options: [
+                    "The hottest layer",
+                    "The thinnest, outermost layer where we live",
+                    "Made of liquid metal",
+                    "The center of Earth"
+                ],
+                correct: 1
+            },
+            {
+                question: "The inner core is:",
+                options: [
+                    "Liquid",
+                    "Gas",
+                    "Solid despite being extremely hot",
+                    "Hollow"
+                ],
+                correct: 2
+            },
+
+            // EARTH-SUN RELATIONSHIP (5 questions)
+            {
+                question: "Earth is tilted at how many degrees?",
+                options: ["10.5", "23.5", "45", "90"],
+                correct: 1
+            },
+            {
+                question: "Earth completes one rotation every:",
+                options: ["12 hours", "24 hours", "7 days", "365 days"],
+                correct: 1
+            },
+            {
+                question: "One complete trip around the sun takes:",
+                options: ["30 days", "100 days", "365¼ days", "500 days"],
+                correct: 2
+            },
+            {
+                question: "When is the summer solstice?",
+                options: ["March 21", "June 21", "September 23", "December 21"],
+                correct: 1
+            },
+            {
+                question: "The spring equinox occurs on:",
+                options: ["March 21", "June 21", "September 23", "December 21"],
+                correct: 0
+            },
+
+            // CHANGES TO EARTH (5 questions)
+            {
+                question: "Weathering is:",
+                options: [
+                    "Moving rocks to new places",
+                    "Breaking down rocks into smaller pieces",
+                    "Building mountains",
+                    "Creating volcanoes"
+                ],
+                correct: 1
+            },
+            {
+                question: "Erosion is caused by:",
+                options: [
+                    "Tectonic plates colliding",
+                    "Volcanoes erupting",
+                    "Wind, water, and ice moving materials",
+                    "Earthquakes"
+                ],
+                correct: 2
+            },
+            {
+                question: "A tsunami is:",
+                options: [
+                    "A type of earthquake",
+                    "A huge ocean wave caused by underwater earthquakes or volcanic eruptions",
+                    "A hurricane",
+                    "A tornado over water"
+                ],
+                correct: 1
+            },
+            {
+                question: "How many large tectonic plates make up Earth's crust?",
+                options: ["8", "12", "16", "20"],
+                correct: 2
+            },
+            {
+                question: "Which is a natural disaster that causes sudden changes to Earth's surface?",
+                options: [
+                    "Weathering",
+                    "Erosion",
+                    "Volcanic eruption",
+                    "Condensation"
+                ],
+                correct: 2
+            },
+
+            // GOVERNMENT (3 questions)
+            {
+                question: "In a democracy:",
+                options: [
+                    "One person has all the power",
+                    "Citizens vote for their leaders",
+                    "Leadership is inherited",
+                    "No one votes"
+                ],
+                correct: 1
+            },
+            {
+                question: "In a dictatorship:",
+                options: [
+                    "Everyone votes",
+                    "Leadership is passed down through families",
+                    "One person has absolute power",
+                    "There is no government"
+                ],
+                correct: 2
+            },
+            {
+                question: "In a monarchy, leadership is passed down through:",
+                options: [
+                    "Elections",
+                    "Heredity (family lines)",
+                    "Military power",
+                    "Random selection"
+                ],
+                correct: 1
+            },
+
+            // ECONOMIES (4 questions)
+            {
+                question: "In a market economy:",
+                options: [
+                    "The government owns everything",
+                    "Most businesses are privately owned",
+                    "There is no trade",
+                    "Only farming exists"
+                ],
+                correct: 1
+            },
+            {
+                question: "A traditional economy is based on:",
+                options: [
+                    "Modern technology",
+                    "Government control",
+                    "Customs and traditions passed down through families",
+                    "International trade"
+                ],
+                correct: 2
+            },
+            {
+                question: "A mixed economy combines:",
+                options: [
+                    "Only government ownership",
+                    "Only private ownership",
+                    "Both private and government ownership",
+                    "No ownership at all"
+                ],
+                correct: 2
+            },
+            {
+                question: "GDP stands for:",
+                options: [
+                    "Government Development Plan",
+                    "Gross Domestic Product",
+                    "Global Distribution Process",
+                    "General Daily Production"
+                ],
+                correct: 1
+            },
+
+            // CULTURE (5 questions)
+            {
+                question: "Culture includes:",
+                options: [
+                    "Only language",
+                    "Language, traditions, food, religion, and customs",
+                    "Only food",
+                    "Only religion"
+                ],
+                correct: 1
+            },
+            {
+                question: "Cultural blending happens when:",
+                options: [
+                    "People from different cultures never meet",
+                    "People from different cultures mix and traditions blend",
+                    "Everyone speaks the same language",
+                    "All traditions disappear"
+                ],
+                correct: 1
+            },
+            {
+                question: "Religion influences culture by affecting:",
+                options: [
+                    "Only holidays",
+                    "Only food",
+                    "Holidays, food, dress, values, and beliefs",
+                    "Nothing"
+                ],
+                correct: 2
+            },
+            {
+                question: "A dialect is:",
+                options: [
+                    "A completely different language",
+                    "A regional variety of language with unique features",
+                    "Sign language",
+                    "Written language only"
+                ],
+                correct: 1
+            },
+            {
+                question: "An advantage of cultural blending is:",
+                options: [
+                    "Traditional cultures may be lost",
+                    "People learn from each other and create new ideas",
+                    "Conflicts always increase",
+                    "Everything stays the same"
+                ],
+                correct: 1
+            },
+
+            // MAPS (4 questions)
+            {
+                question: "A compass rose shows:",
+                options: [
+                    "Distance",
+                    "Directions (North, South, East, West)",
+                    "Symbols",
+                    "The title"
+                ],
+                correct: 1
+            },
+            {
+                question: "A map's scale tells you:",
+                options: [
+                    "What symbols mean",
+                    "Which direction is north",
+                    "How distances on the map relate to real distances",
+                    "The map's title"
+                ],
+                correct: 2
+            },
+            {
+                question: "The key or legend explains:",
+                options: [
+                    "Directions",
+                    "What symbols on the map mean",
+                    "Distance",
+                    "The map's creator"
+                ],
+                correct: 1
+            },
+            {
+                question: "A physical map shows:",
+                options: [
+                    "Countries and borders",
+                    "Natural features like mountains and rivers",
+                    "Only roads",
+                    "Population data"
+                ],
+                correct: 1
+            }
+        ];
+
+        let isFlashcardMode = false;
+
+        // Initialize vocabulary display
+        function displayVocabulary() {
+            const container = document.getElementById('vocabList');
+            container.innerHTML = '';
+            
+            if (!isFlashcardMode) {
+                // Regular card mode
+                vocabulary.forEach(item => {
+                    const card = document.createElement('div');
+                    card.className = 'vocab-card';
+                    card.innerHTML = `
+                        <div class="vocab-term">${item.term}</div>
+                        <div class="vocab-definition">${item.definition}</div>
+                    `;
+                    container.appendChild(card);
+                });
+            } else {
+                // Flashcard mode
+                container.className = 'flashcard-mode';
+                vocabulary.forEach((item, index) => {
+                    const flashcard = document.createElement('div');
+                    flashcard.className = 'vocab-card';
+                    flashcard.innerHTML = `
+                        <div class="flashcard" onclick="flipCard(${index})">
+                            <div class="flashcard-front">
+                                ${item.term}
+                            </div>
+                            <div class="flashcard-back">
+                                ${item.definition}
+                            </div>
+                        </div>
+                    `;
+                    container.appendChild(flashcard);
+                });
+            }
+        }
+
+        function toggleFlashcardMode() {
+            isFlashcardMode = !isFlashcardMode;
+            displayVocabulary();
+        }
+
+        function flipCard(index) {
+            const cards = document.querySelectorAll('.flashcard');
+            cards[index].classList.toggle('flipped');
+        }
+
+        // Initialize practice exam
+        function displayExam() {
+            const container = document.getElementById('quizContainer');
+            container.innerHTML = '';
+            
+            examQuestions.forEach((q, index) => {
+                const questionDiv = document.createElement('div');
+                questionDiv.className = 'question';
+                questionDiv.innerHTML = `
+                    <div class="question-text">${index + 1}. ${q.question}</div>
+                    ${q.options.map((option, optIndex) => `
+                        <div class="option" onclick="selectOption(${index}, ${optIndex})">
+                            ${String.fromCharCode(65 + optIndex)}. ${option}
+                        </div>
+                    `).join('')}
+                `;
+                container.appendChild(questionDiv);
+            });
+        }
+
+        let userAnswers = {};
+
+        function selectOption(questionIndex, optionIndex) {
+            const question = document.querySelectorAll('.question')[questionIndex];
+            const options = question.querySelectorAll('.option');
+            
+            options.forEach((opt, idx) => {
+                opt.classList.remove('selected');
+                if (idx === optionIndex) {
+                    opt.classList.add('selected');
+                }
+            });
+            
+            userAnswers[questionIndex] = optionIndex;
+        }
+
+        function submitQuiz() {
+            let correct = 0;
+            const questions = document.querySelectorAll('.question');
+            
+            examQuestions.forEach((q, index) => {
+                const question = questions[index];
+                const options = question.querySelectorAll('.option');
+                
+                options.forEach((opt, optIndex) => {
+                    opt.onclick = null; // Disable further clicks
+                    
+                    if (optIndex === q.correct) {
+                        opt.classList.add('correct');
+                    }
+                    
+                    if (userAnswers[index] === optIndex && optIndex !== q.correct) {
+                        opt.classList.add('incorrect');
+                    }
+                });
+                
+                if (userAnswers[index] === q.correct) {
+                    correct++;
+                }
+            });
+            
+            const percentage = Math.round((correct / examQuestions.length) * 100);
+            const scoreDisplay = document.getElementById('scoreDisplay');
+            const scoreText = document.getElementById('scoreText');
+            const feedbackText = document.getElementById('feedbackText');
+            
+            scoreText.textContent = `${correct}/${examQuestions.length} (${percentage}%)`;
+            
+            if (percentage >= 90) {
+                feedbackText.textContent = "🎉 Excellent! You're ready for the exam!";
+            } else if (percentage >= 80) {
+                feedbackText.textContent = "👍 Great job! Review the questions you missed.";
+            } else if (percentage >= 70) {
+                feedbackText.textContent = "📚 Good effort! Study the areas where you struggled.";
+            } else {
+                feedbackText.textContent = "💪 Keep studying! Review all sections carefully.";
+            }
+            
+            scoreDisplay.classList.add('show');
+            
+            // Scroll to score
+            scoreDisplay.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        function showTab(tabName) {
+            // Hide all tabs
+            const tabs = document.querySelectorAll('.tab-content');
+            tabs.forEach(tab => tab.classList.remove('active'));
+            
+            // Remove active class from all nav tabs
+            const navTabs = document.querySelectorAll('.nav-tab');
+            navTabs.forEach(tab => tab.classList.remove('active'));
+            
+            // Show selected tab
+            document.getElementById(tabName).classList.add('active');
+            
+            // Add active class to clicked nav tab
+            event.target.classList.add('active');
+        }
+
+        // Drag and Drop Functionality for Labeling Exercises
+        let draggedElement = null;
+        let dropZoneAnswers = {};
+
+        function initializeDragAndDrop() {
+            const allLabels = document.querySelectorAll('.label-item');
+            const allDropZones = document.querySelectorAll('.drop-zone');
+
+            allLabels.forEach(label => {
+                label.addEventListener('dragstart', handleDragStart);
+                label.addEventListener('dragend', handleDragEnd);
+            });
+
+            allDropZones.forEach(zone => {
+                zone.addEventListener('dragover', handleDragOver);
+                zone.addEventListener('drop', handleDrop);
+                zone.addEventListener('dragleave', handleDragLeave);
+            });
+        }
+
+        function handleDragStart(e) {
+            draggedElement = this;
+            this.classList.add('dragging');
+            e.dataTransfer.effectAllowed = 'move';
+            e.dataTransfer.setData('text/html', this.innerHTML);
+        }
+
+        function handleDragEnd(e) {
+            this.classList.remove('dragging');
+        }
+
+        function handleDragOver(e) {
+            if (e.preventDefault) {
+                e.preventDefault();
+            }
+            e.dataTransfer.dropEffect = 'move';
+            this.classList.add('drag-over');
+            return false;
+        }
+
+        function handleDragLeave(e) {
+            this.classList.remove('drag-over');
+        }
+
+        function handleDrop(e) {
+            if (e.stopPropagation) {
+                e.stopPropagation();
+            }
+            
+            this.classList.remove('drag-over');
+            
+            if (draggedElement) {
+                // Clear any previous answer in this zone
+                this.textContent = draggedElement.textContent;
+                this.classList.add('filled');
+                
+                // Store the answer
+                dropZoneAnswers[this.id] = draggedElement.textContent;
+                
+                // Mark the label as placed
+                draggedElement.classList.add('placed');
+                draggedElement.draggable = false;
+            }
+            
+            return false;
+        }
+
+        // Check answers functions for each exercise
+        function checkContinentsAnswers() {
+            const dropZones = document.querySelectorAll('#continentLabels').length > 0 ? 
+                document.querySelectorAll('[id^="drop-"]') : [];
+            let correct = 0;
+            let total = 0;
+
+            dropZones.forEach(zone => {
+                if (zone.id.startsWith('drop-na') || zone.id.startsWith('drop-sa') || 
+                    zone.id.startsWith('drop-eu') || zone.id.startsWith('drop-af') || 
+                    zone.id.startsWith('drop-as') || zone.id.startsWith('drop-au') || 
+                    zone.id.startsWith('drop-an') || zone.id.startsWith('drop-pacific') || 
+                    zone.id.startsWith('drop-atlantic') || zone.id.startsWith('drop-indian') || 
+                    zone.id.startsWith('drop-arctic') || zone.id.startsWith('drop-southern')) {
+                    
+                    const correctAnswer = zone.getAttribute('data-answer');
+                    const userAnswer = dropZoneAnswers[zone.id];
+                    
+                    total++;
+                    
+                    if (userAnswer === correctAnswer) {
+                        zone.classList.remove('incorrect');
+                        zone.classList.add('filled');
+                        correct++;
+                    } else if (userAnswer) {
+                        zone.classList.remove('filled');
+                        zone.classList.add('incorrect');
+                    }
+                }
+            });
+
+            const result = document.getElementById('continentResult');
+            const percentage = Math.round((correct / total) * 100);
+            result.innerHTML = `<h3>Score: ${correct}/${total} (${percentage}%)</h3>`;
+            
+            if (percentage === 100) {
+                result.innerHTML += '<p>🎉 Perfect! You know all the continents and oceans!</p>';
+            } else if (percentage >= 75) {
+                result.innerHTML += '<p>👍 Good job! Review the ones you missed.</p>';
+            } else {
+                result.innerHTML += '<p>📚 Keep practicing! You can do better!</p>';
+            }
+            
+            result.classList.add('show');
+        }
+
+        function resetContinentsExercise() {
+            dropZoneAnswers = {};
+            const dropZones = document.querySelectorAll('[id^="drop-"]');
+            const labels = document.querySelectorAll('#continentLabels .label-item');
+            
+            dropZones.forEach(zone => {
+                if (zone.id.includes('na') || zone.id.includes('sa') || zone.id.includes('eu') || 
+                    zone.id.includes('af') || zone.id.includes('as') || zone.id.includes('au') || 
+                    zone.id.includes('an') || zone.id.includes('pacific') || zone.id.includes('atlantic') || 
+                    zone.id.includes('indian') || zone.id.includes('arctic') || zone.id.includes('southern')) {
+                    zone.textContent = '';
+                    zone.classList.remove('filled', 'incorrect');
+                }
+            });
+            
+            labels.forEach(label => {
+                label.classList.remove('placed');
+                label.draggable = true;
+            });
+            
+            document.getElementById('continentResult').classList.remove('show');
+        }
+
+        function checkEarthLayersAnswers() {
+            const layerZones = ['drop-crust', 'drop-mantle', 'drop-outer-core', 'drop-inner-core'];
+            let correct = 0;
+            let total = layerZones.length;
+
+            layerZones.forEach(zoneId => {
+                const zone = document.getElementById(zoneId);
+                const correctAnswer = zone.getAttribute('data-answer');
+                const userAnswer = dropZoneAnswers[zoneId];
+                
+                if (userAnswer === correctAnswer) {
+                    zone.classList.remove('incorrect');
+                    zone.classList.add('filled');
+                    correct++;
+                } else if (userAnswer) {
+                    zone.classList.remove('filled');
+                    zone.classList.add('incorrect');
+                }
+            });
+
+            const result = document.getElementById('earthLayersResult');
+            const percentage = Math.round((correct / total) * 100);
+            result.innerHTML = `<h3>Score: ${correct}/${total} (${percentage}%)</h3>`;
+            
+            if (percentage === 100) {
+                result.innerHTML += '<p>🎉 Perfect! You know all Earth\'s layers!</p>';
+            } else if (percentage >= 75) {
+                result.innerHTML += '<p>👍 Good job! Review the ones you missed.</p>';
+            } else {
+                result.innerHTML += '<p>📚 Keep practicing! Remember: Crust → Mantle → Outer Core → Inner Core</p>';
+            }
+            
+            result.classList.add('show');
+        }
+
+        function resetEarthLayersExercise() {
+            const layerZones = ['drop-crust', 'drop-mantle', 'drop-outer-core', 'drop-inner-core'];
+            const labels = document.querySelectorAll('#earthLayersLabels .label-item');
+            
+            layerZones.forEach(zoneId => {
+                const zone = document.getElementById(zoneId);
+                zone.textContent = '';
+                zone.classList.remove('filled', 'incorrect');
+                delete dropZoneAnswers[zoneId];
+            });
+            
+            labels.forEach(label => {
+                label.classList.remove('placed');
+                label.draggable = true;
+            });
+            
+            document.getElementById('earthLayersResult').classList.remove('show');
+        }
+
+        function checkWaterCycleAnswers() {
+            const cycleZones = ['drop-evaporation', 'drop-condensation', 'drop-precipitation', 'drop-collection'];
+            let correct = 0;
+            let total = cycleZones.length;
+
+            cycleZones.forEach(zoneId => {
+                const zone = document.getElementById(zoneId);
+                const correctAnswer = zone.getAttribute('data-answer');
+                const userAnswer = dropZoneAnswers[zoneId];
+                
+                if (userAnswer === correctAnswer) {
+                    zone.classList.remove('incorrect');
+                    zone.classList.add('filled');
+                    correct++;
+                } else if (userAnswer) {
+                    zone.classList.remove('filled');
+                    zone.classList.add('incorrect');
+                }
+            });
+
+            const result = document.getElementById('waterCycleResult');
+            const percentage = Math.round((correct / total) * 100);
+            result.innerHTML = `<h3>Score: ${correct}/${total} (${percentage}%)</h3>`;
+            
+            if (percentage === 100) {
+                result.innerHTML += '<p>🎉 Perfect! You understand the water cycle!</p>';
+            } else if (percentage >= 75) {
+                result.innerHTML += '<p>👍 Good job! Review the ones you missed.</p>';
+            } else {
+                result.innerHTML += '<p>📚 Keep practicing! Remember: Evaporation → Condensation → Precipitation → Collection</p>';
+            }
+            
+            result.classList.add('show');
+        }
+
+        function resetWaterCycleExercise() {
+            const cycleZones = ['drop-evaporation', 'drop-condensation', 'drop-precipitation', 'drop-collection'];
+            const labels = document.querySelectorAll('#waterCycleLabels .label-item');
+            
+            cycleZones.forEach(zoneId => {
+                const zone = document.getElementById(zoneId);
+                zone.textContent = '';
+                zone.classList.remove('filled', 'incorrect');
+                delete dropZoneAnswers[zoneId];
+            });
+            
+            labels.forEach(label => {
+                label.classList.remove('placed');
+                label.draggable = true;
+            });
+            
+            document.getElementById('waterCycleResult').classList.remove('show');
+        }
+
+        function checkMapPartsAnswers() {
+            const mapZones = ['drop-title', 'drop-compass', 'drop-scale', 'drop-key'];
+            let correct = 0;
+            let total = mapZones.length;
+
+            mapZones.forEach(zoneId => {
+                const zone = document.getElementById(zoneId);
+                const correctAnswer = zone.getAttribute('data-answer');
+                const userAnswer = dropZoneAnswers[zoneId];
+                
+                if (userAnswer === correctAnswer) {
+                    zone.classList.remove('incorrect');
+                    zone.classList.add('filled');
+                    correct++;
+                } else if (userAnswer) {
+                    zone.classList.remove('filled');
+                    zone.classList.add('incorrect');
+                }
+            });
+
+            const result = document.getElementById('mapPartsResult');
+            const percentage = Math.round((correct / total) * 100);
+            result.innerHTML = `<h3>Score: ${correct}/${total} (${percentage}%)</h3>`;
+            
+            if (percentage === 100) {
+                result.innerHTML += '<p>🎉 Perfect! You know all parts of a map!</p>';
+            } else if (percentage >= 75) {
+                result.innerHTML += '<p>👍 Good job! Review the ones you missed.</p>';
+            } else {
+                result.innerHTML += '<p>📚 Keep practicing! Every map needs: Title, Compass Rose, Scale Bar, and Key/Legend</p>';
+            }
+            
+            result.classList.add('show');
+        }
+
+        function resetMapPartsExercise() {
+            const mapZones = ['drop-title', 'drop-compass', 'drop-scale', 'drop-key'];
+            const labels = document.querySelectorAll('#mapPartsLabels .label-item');
+            
+            mapZones.forEach(zoneId => {
+                const zone = document.getElementById(zoneId);
+                zone.textContent = '';
+                zone.classList.remove('filled', 'incorrect');
+                delete dropZoneAnswers[zoneId];
+            });
+            
+            labels.forEach(label => {
+                label.classList.remove('placed');
+                label.draggable = true;
+            });
+            
+            document.getElementById('mapPartsResult').classList.remove('show');
+        }
+
+        // Initialize on page load
+        window.onload = function() {
+            displayVocabulary();
+            displayExam();
+            initializeDragAndDrop();
+        };
+    </script>
+</body>
+</html>
